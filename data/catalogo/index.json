@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "zona": "Córdoba Capital (exclusivo)",
  "fuente": "sepa+vtex+scrape",
- "total_items": 15774,
+ "total_items": 8175,
  "total_supers": 13,
  "nota": "Precios de sucursales de Córdoba Capital (SEPA) + cadenas cordobesas. Nada fuera de la capital.",
  "supers": [
   {
    "id": "almacor",
    "nombre": "Almacor",
-   "items": 100,
+   "items": 145,
    "sucursales": 0,
    "cobertura": "parcial (folleto)",
    "fuente": "pdf",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
@@ -25,8 +25,8 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-11-15",
-   "stale": true
+   "actualizado": "2026-12-03",
+   "stale": false
   },
   {
    "id": "carrefour",
@@ -36,7 +36,7 @@
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
@@ -47,7 +47,7 @@
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
@@ -58,29 +58,29 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-11-15",
-   "stale": true
+   "actualizado": "2026-12-03",
+   "stale": false
   },
   {
    "id": "disco",
    "nombre": "Disco",
-   "items": 2550,
-   "sucursales": 0,
-   "cobertura": "parcial (tope API)",
-   "fuente": "vtex",
-   "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-02",
+   "items": 2,
+   "sucursales": 24,
+   "cobertura": "completa",
+   "fuente": "sepa",
+   "zona": "Córdoba Capital",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
    "id": "jumbo",
    "nombre": "Jumbo",
-   "items": 2550,
-   "sucursales": 0,
-   "cobertura": "parcial (tope API)",
-   "fuente": "vtex",
-   "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-02",
+   "items": 2,
+   "sucursales": 24,
+   "cobertura": "completa",
+   "fuente": "sepa",
+   "zona": "Córdoba Capital",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
@@ -91,7 +91,7 @@
    "cobertura": "parcial (mayorista)",
    "fuente": "sheet",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
@@ -102,7 +102,7 @@
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-02",
+   "actualizado": "2026-12-03",
    "stale": false
   },
   {
@@ -113,8 +113,8 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-11-15",
-   "stale": true
+   "actualizado": "2026-12-03",
+   "stale": false
   },
   {
    "id": "sepa-24-2",
@@ -124,8 +124,8 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-11-15",
-   "stale": true
+   "actualizado": "2026-12-03",
+   "stale": false
   },
   {
    "id": "sepa-8-1",
@@ -135,18 +135,18 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-11-15",
-   "stale": true
+   "actualizado": "2026-12-03",
+   "stale": false
   },
   {
    "id": "vea",
    "nombre": "Vea",
-   "items": 2550,
-   "sucursales": 0,
-   "cobertura": "parcial (tope API)",
-   "fuente": "vtex",
-   "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-02",
+   "items": 2,
+   "sucursales": 24,
+   "cobertura": "completa",
+   "fuente": "sepa",
+   "zona": "Córdoba Capital",
+   "actualizado": "2026-12-03",
    "stale": false
   }
  ]
