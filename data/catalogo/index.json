@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-11",
  "zona": "Córdoba Capital (exclusivo)",
  "fuente": "sepa+vtex+scrape",
- "total_items": 8136,
+ "total_items": 8120,
  "total_supers": 13,
  "nota": "Precios de sucursales de Córdoba Capital (SEPA) + cadenas cordobesas. Nada fuera de la capital.",
  "supers": [
   {
    "id": "almacor",
    "nombre": "Almacor",
-   "items": 145,
+   "items": 100,
    "sucursales": 0,
    "cobertura": "parcial (folleto)",
    "fuente": "pdf",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -25,29 +25,29 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
    "id": "carrefour",
    "nombre": "Carrefour Online",
-   "items": 2526,
+   "items": 2548,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
    "id": "cordiez",
    "nombre": "Cordiez",
-   "items": 2548,
+   "items": 2550,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -58,7 +58,7 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -69,7 +69,7 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -80,7 +80,7 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -91,18 +91,18 @@
    "cobertura": "parcial (mayorista)",
    "fuente": "sheet",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
    "id": "mas",
    "nombre": "ChangoMas",
-   "items": 2542,
+   "items": 2547,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -113,7 +113,7 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -125,7 +125,7 @@
    "fuente": "sepa",
    "zona": "Córdoba Capital",
    "actualizado": "2026-12-09",
-   "stale": false
+   "stale": true
   },
   {
    "id": "sepa-8-1",
@@ -135,7 +135,7 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   },
   {
@@ -146,7 +146,7 @@
    "cobertura": "completa",
    "fuente": "sepa",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-09",
+   "actualizado": "2026-12-11",
    "stale": false
   }
  ]
