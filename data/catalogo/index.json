@@ -2,7 +2,7 @@
  "actualizado": "2026-12-12",
  "zona": "Córdoba Capital (exclusivo)",
  "fuente": "sepa+vtex+scrape",
- "total_items": 8120,
+ "total_items": 8109,
  "total_supers": 13,
  "nota": "Precios de sucursales de Córdoba Capital (SEPA) + cadenas cordobesas. Nada fuera de la capital.",
  "supers": [
@@ -31,7 +31,7 @@
   {
    "id": "carrefour",
    "nombre": "Carrefour Online",
-   "items": 2549,
+   "items": 2546,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
@@ -97,7 +97,7 @@
   {
    "id": "mas",
    "nombre": "ChangoMas",
-   "items": 2546,
+   "items": 2538,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
