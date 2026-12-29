@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "zona": "Córdoba Capital (exclusivo)",
  "fuente": "sepa+vtex+scrape",
- "total_items": 7723,
+ "total_items": 13360,
  "total_supers": 13,
  "nota": "Precios de sucursales de Córdoba Capital (SEPA) + cadenas cordobesas. Nada fuera de la capital.",
  "supers": [
@@ -14,7 +14,7 @@
    "cobertura": "parcial (folleto)",
    "fuente": "pdf",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
@@ -26,28 +26,28 @@
    "fuente": "sepa",
    "zona": "Córdoba Capital",
    "actualizado": "2026-12-28",
-   "stale": false
+   "stale": true
   },
   {
    "id": "carrefour",
    "nombre": "Carrefour Online",
-   "items": 2540,
+   "items": 2511,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
    "id": "cordiez",
    "nombre": "Cordiez",
-   "items": 2550,
+   "items": 200,
    "sucursales": 0,
    "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
@@ -59,28 +59,28 @@
    "fuente": "sepa",
    "zona": "Córdoba Capital",
    "actualizado": "2026-12-28",
-   "stale": false
+   "stale": true
   },
   {
    "id": "disco",
    "nombre": "Disco",
-   "items": 2,
-   "sucursales": 24,
-   "cobertura": "completa",
-   "fuente": "sepa",
-   "zona": "Córdoba Capital",
-   "actualizado": "2026-12-28",
+   "items": 2530,
+   "sucursales": 0,
+   "cobertura": "parcial (tope API)",
+   "fuente": "vtex",
+   "zona": "Online (entrega en Córdoba Capital)",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
    "id": "jumbo",
    "nombre": "Jumbo",
-   "items": 2,
-   "sucursales": 24,
-   "cobertura": "completa",
-   "fuente": "sepa",
-   "zona": "Córdoba Capital",
-   "actualizado": "2026-12-28",
+   "items": 2544,
+   "sucursales": 0,
+   "cobertura": "parcial (tope API)",
+   "fuente": "vtex",
+   "zona": "Online (entrega en Córdoba Capital)",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
@@ -91,18 +91,18 @@
    "cobertura": "parcial (mayorista)",
    "fuente": "sheet",
    "zona": "Córdoba Capital",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
    "id": "mas",
    "nombre": "ChangoMas",
-   "items": 2146,
+   "items": 2546,
    "sucursales": 0,
-   "cobertura": "completa",
+   "cobertura": "parcial (tope API)",
    "fuente": "vtex",
    "zona": "Online (entrega en Córdoba Capital)",
-   "actualizado": "2026-12-28",
+   "actualizado": "2026-12-29",
    "stale": false
   },
   {
@@ -114,7 +114,7 @@
    "fuente": "sepa",
    "zona": "Córdoba Capital",
    "actualizado": "2026-12-28",
-   "stale": false
+   "stale": true
   },
   {
    "id": "sepa-24-2",
@@ -136,17 +136,17 @@
    "fuente": "sepa",
    "zona": "Córdoba Capital",
    "actualizado": "2026-12-28",
-   "stale": false
+   "stale": true
   },
   {
    "id": "vea",
    "nombre": "Vea",
-   "items": 2,
-   "sucursales": 24,
-   "cobertura": "completa",
-   "fuente": "sepa",
-   "zona": "Córdoba Capital",
-   "actualizado": "2026-12-28",
+   "items": 2548,
+   "sucursales": 0,
+   "cobertura": "parcial (tope API)",
+   "fuente": "vtex",
+   "zona": "Online (entrega en Córdoba Capital)",
+   "actualizado": "2026-12-29",
    "stale": false
   }
  ]
